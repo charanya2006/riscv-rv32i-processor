@@ -151,6 +151,16 @@ WB STAGE:         |            |            |             |              |      
 | **Fibonacci Loop**  | `fibonacci.hex`   | 13 | 116 | 1.14 | **100% PASSED (13/13)** |
 | **Mixed Workload**  | `cpi_benchmark.hex` | 8 | 60 | **1.18** | **100% PASSED (8/8)** |
 
+### Observed EDA Playground (Icarus Verilog 12.0 + EPWave) Verification
+1. **`cpi_benchmark.hex` (Mixed Workload)**:
+   - `8/8` automated self-checks passed (`Mem[0]=100`, `x22=125`, `x30=485`, `x31=487`, `Mem[4]=519`, `x7=649`, `Mem[8]=649`, `x12=661`).
+   - **60 cycles elapsed**, **51 retired instructions**, **1.18 CPI** (`3` load-use hazard stalls + `4` branch flushes + `4`-cycle pipeline fill).
+2. **`hazard_tests.hex` (EPWave Waveform)**:
+   - Confirmed `forward_a_e` / `forward_b_e` transitioning between `2` (`MEM->EX`) and `1` (`WB->EX`) for back-to-back ALU dependencies (`0xa -> 0xf -> 0x19`).
+   - Confirmed load-use stall holding `debug_pc_f_o` at `0x18` and `0x24` for 1 cycle while `flush_e` pulses `1` to insert an EX bubble, followed by forwarding `0x23` (`35`) and `0x2d` (`45`).
+3. **`branch_tests.hex` (EPWave Waveform)**:
+   - Confirmed `pc_src_e` pulsing on taken branches/jumps, `debug_pc_f_o` redirecting to `pc_target_e` (`0x18`, `0x38`, `0x4c`, `0x44`, `0x54`, `0x58`), and `debug_flush_o` + `flush_e` clearing `instr_d` to `0x00000013` (`NOP`).
+
 *\*Note: Directed micro-tests enter an infinite self-loop (`beq x0, x0, end`) at the end of execution while the testbench runs for 120 cycles to confirm steady-state behavior.*
 
 ### Fibonacci Benchmark Performance
