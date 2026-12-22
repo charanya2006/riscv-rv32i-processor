@@ -158,8 +158,13 @@ WB STAGE:         |            |            |             |              |      
 2. **`hazard_tests.hex` (EPWave Waveform)**:
    - Confirmed `forward_a_e` / `forward_b_e` transitioning between `2` (`MEM->EX`) and `1` (`WB->EX`) for back-to-back ALU dependencies (`0xa -> 0xf -> 0x19`).
    - Confirmed load-use stall holding `debug_pc_f_o` at `0x18` and `0x24` for 1 cycle while `flush_e` pulses `1` to insert an EX bubble, followed by forwarding `0x23` (`35`) and `0x2d` (`45`).
+
+   ![Hazard Forwarding and Load-Use Stall EPWave](images/hazard_forwarding_epwave.png)
+
 3. **`branch_tests.hex` (EPWave Waveform)**:
    - Confirmed `pc_src_e` pulsing on taken branches/jumps, `debug_pc_f_o` redirecting to `pc_target_e` (`0x18`, `0x38`, `0x4c`, `0x44`, `0x54`, `0x58`), and `debug_flush_o` + `flush_e` clearing `instr_d` to `0x00000013` (`NOP`).
+
+   ![Branch Flushing and Target Redirection EPWave](images/branch_flush_epwave.png)
 
 *\*Note: Directed micro-tests enter an infinite self-loop (`beq x0, x0, end`) at the end of execution while the testbench runs for 120 cycles to confirm steady-state behavior.*
 

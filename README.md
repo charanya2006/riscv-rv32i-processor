@@ -233,7 +233,14 @@ cpi_benchmark.hex    | PASSED   | 8      | 0      | 60      | 1.18   | 0.03
 
 ### Cycle-Accurate Timing Waveforms
 
-Detailed timing analyses and GTKWave configurations are documented in [`doc/waveforms_and_results.md`](doc/waveforms_and_results.md).
+Detailed timing analyses and GTKWave/EPWave captures are documented in [`doc/waveforms_and_results.md`](doc/waveforms_and_results.md).
+
+#### EPWave Verification Captures (Icarus Verilog 12.0)
+**1. RAW Data Forwarding & Load-Use Hazard Stalling (`hazard_tests.hex`)**
+![Hazard Forwarding and Load-Use Stall EPWave](doc/images/hazard_forwarding_epwave.png)
+
+**2. Control Hazard Branch Flushing & Target Redirection (`branch_tests.hex`)**
+![Branch Flushing and Target Redirection EPWave](doc/images/branch_flush_epwave.png)
 
 #### 1. RAW Forwarding Waveform (EX-to-EX & MEM-to-EX)
 ```text
