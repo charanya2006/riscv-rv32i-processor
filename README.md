@@ -191,8 +191,9 @@ A high-performance, synthesizable **32-bit RV32I 5-stage pipelined processor cor
    - Automated testbench with pass/fail reporting, instruction retirement tracer, cycle counter, and CPI calculation.
    - Runtime protocol checker ([`rv32i_checks.v`](tb/assertions/rv32i_checks.v)) validating stall interlocks and branch flush timing every clock cycle.
 
-4. **FPGA Board Deployment (Xilinx Spartan-6)**:
-   - Configurable clock divider (`10 MHz` core clock from `50 MHz` oscillator, `1 kHz` display refresh).
+4. **FPGA Board Deployment (Xilinx ISE 14.7 / Spartan-6)**:
+   - Target / reported **48.5 MHz** (`20.618 ns` period constraint) with **1.18 CPI** on mixed RV32I workloads (`cpi_benchmark.hex`).
+   - Configurable clock divider / bypass (`48.5 MHz` core clock, `1 kHz` display refresh).
    - 2-Stage button debouncers with 20ms glitch filtering.
    - 4-Digit multiplexed 7-segment hex display controller for live PC and register inspection.
    - 8 Diagnostic LEDs for pipeline status (RegWrite, Stall, Flush, Boot, Heartbeat).

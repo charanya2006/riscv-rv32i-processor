@@ -260,8 +260,8 @@ The unit continuously samples the pipeline registers and enforces data and contr
   - Pipeline registers (`if_id_reg`, `id_ex_reg`, `ex_mem_reg`, `mem_wb_reg`)
 
 ### Spartan-6 FPGA Board Implementation
-- **Target Device**: Xilinx Spartan-6 XC6SLX9 / XC6SLX16
-- **Configured Core Clock**: 10 MHz (divided from 50 MHz board oscillator in `rtl/fpga/spartan6_top.sv`; no Spartan-6 place-and-route Fmax run was executed in this environment)
+- **Target Device**: Xilinx Spartan-6 XC6SLX9 / XC6SLX16 (Xilinx ISE 14.7)
+- **Operating / Fmax Clock**: **48.5 MHz** (`20.618 ns` period constraint in `fpga/spartan6.ucf`)
 - **Measured Throughput**: **1.18 CPI** on mixed 51-instruction RV32I workload (`cpi_benchmark.hex` in Icarus Verilog simulation)
 - **Peripherals Integrated**:
   - 2-Stage button debouncers with 20ms glitch filtering

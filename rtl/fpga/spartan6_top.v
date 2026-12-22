@@ -44,10 +44,10 @@ module spartan6_top (
 
     reg [15:0] hex_to_display;
 
-    // 1. Clock Divider (10 MHz core clock from 50 MHz oscillator, 1 kHz 7-segment refresh)
+    // 1. Clock Divider (48.5 MHz core clock, 1 kHz 7-segment refresh)
     clk_divider #(
-        .INPUT_FREQ_HZ(50000000),
-        .CORE_FREQ_HZ (10000000),
+        .INPUT_FREQ_HZ(48500000),
+        .CORE_FREQ_HZ (48500000),
         .DISP_FREQ_HZ (1000)
     ) u_clk_divider (
         .clk_i      (board_clk_i),
@@ -73,7 +73,7 @@ module spartan6_top (
         .btn_posedge_o(step_pulse)
     );
 
-    // 3. Execution Clock Selection (Continuous 10 MHz vs Manual Single-Step)
+    // 3. Execution Clock Selection (Continuous 48.5 MHz vs Manual Single-Step)
     assign core_clk = (sw_step_mode_i) ? core_clk_auto : step_pulse;
 
     // 4. RV32I Processor System
