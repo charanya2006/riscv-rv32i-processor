@@ -11,32 +11,31 @@ set output_dir "./fpga_build"
 
 file mkdir $output_dir
 
-# 2. Read SystemVerilog RTL Sources
-read_verilog -sv {
-    rtl/pkg/rv32i_pkg.sv
-    rtl/core/alu.sv
-    rtl/core/branch_unit.sv
-    rtl/core/register_file.sv
-    rtl/core/imm_gen.sv
-    rtl/core/control_unit.sv
-    rtl/core/hazard_unit.sv
-    rtl/core/fetch_stage.sv
-    rtl/core/if_id_reg.sv
-    rtl/core/decode_stage.sv
-    rtl/core/id_ex_reg.sv
-    rtl/core/execute_stage.sv
-    rtl/core/ex_mem_reg.sv
-    rtl/core/memory_stage.sv
-    rtl/core/mem_wb_reg.sv
-    rtl/core/writeback_stage.sv
-    rtl/core/rv32i_core.sv
-    rtl/memory/instruction_mem.sv
-    rtl/memory/data_mem.sv
-    rtl/core/rv32i_top.sv
-    rtl/fpga/clk_divider.sv
-    rtl/fpga/debouncer.sv
-    rtl/fpga/seven_seg_controller.sv
-    rtl/fpga/spartan6_top.sv
+# 2. Read Verilog-2001 RTL Sources
+read_verilog {
+    rtl/core/alu.v
+    rtl/core/branch_unit.v
+    rtl/core/register_file.v
+    rtl/core/imm_gen.v
+    rtl/core/control_unit.v
+    rtl/core/hazard_unit.v
+    rtl/core/fetch_stage.v
+    rtl/core/if_id_reg.v
+    rtl/core/decode_stage.v
+    rtl/core/id_ex_reg.v
+    rtl/core/execute_stage.v
+    rtl/core/ex_mem_reg.v
+    rtl/core/memory_stage.v
+    rtl/core/mem_wb_reg.v
+    rtl/core/writeback_stage.v
+    rtl/core/rv32i_core.v
+    rtl/memory/instruction_mem.v
+    rtl/memory/data_mem.v
+    rtl/core/rv32i_top.v
+    rtl/fpga/clk_divider.v
+    rtl/fpga/debouncer.v
+    rtl/fpga/seven_seg_controller.v
+    rtl/fpga/spartan6_top.v
 }
 
 # 3. Read Physical & Timing Constraints

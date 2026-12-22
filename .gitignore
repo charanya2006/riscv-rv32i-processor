@@ -1,0 +1,7 @@
+.DS_Store
+*.vcd
+sim/sim_rv32i
+fpga_build/
+asic/yosys/*_elaborated.v
+asic/yosys/*_synth.v
+asic/yosys/*.json

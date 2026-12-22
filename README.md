@@ -1,12 +1,12 @@
 # 5-Stage Pipelined RISC-V (RV32I) Processor: RTL-to-GDS Implementation
 
-[![SystemVerilog](https://img.shields.io/badge/Language-SystemVerilog-blue.svg)](https://en.wikipedia.org/wiki/SystemVerilog)
-[![FPGA](https://img.shields.io/badge/FPGA-Xilinx%20Spartan--6%20%7C%20Vivado-red.svg)](https://www.xilinx.com)
+[![Verilog](https://img.shields.io/badge/Language-Verilog--2001-blue.svg)](https://en.wikipedia.org/wiki/Verilog)
+[![FPGA](https://img.shields.io/badge/FPGA-Xilinx%20ISE%2014.7%20%7C%20Spartan--6-red.svg)](https://www.xilinx.com)
 [![ASIC](https://img.shields.io/badge/ASIC-OpenLane%20%7C%20OpenROAD%20%7C%20Yosys-green.svg)](https://github.com/The-OpenROAD-Project/OpenLane)
 [![Verification](https://img.shields.io/badge/Verification-100%25%20Self--Checking%20Passed-brightgreen.svg)]()
 [![License](https://img.shields.io/badge/License-Apache%202.0-yellow.svg)](LICENSE)
 
-A high-performance, synthesizable **32-bit RV32I 5-stage pipelined processor core** implemented in modern **SystemVerilog**, featuring full data forwarding, hardware load-use hazard detection, branch flushing, self-checking SystemVerilog verification suites, FPGA deployment targeting the **Xilinx Spartan-6** family, and ASIC implementation via the **OpenLane/OpenROAD** SkyWater 130nm RTL-to-GDS flow.
+A high-performance, synthesizable **32-bit RV32I 5-stage pipelined processor core** implemented in pure **Verilog-2001 (IEEE 1364-2001)**, featuring full data forwarding, hardware load-use hazard detection, branch flushing, self-checking Verilog verification suites, FPGA deployment targeting **Xilinx ISE 14.7 / Spartan-6**, and ASIC implementation via the **OpenLane/OpenROAD** SkyWater 130nm RTL-to-GDS flow.
 
 ---
 
@@ -187,12 +187,12 @@ A high-performance, synthesizable **32-bit RV32I 5-stage pipelined processor cor
    - **Load-Use Hazard Stalling**: Automatically freezes Fetch (`StallF`) and Decode (`StallD`), inserting a 1-cycle bubble (`FlushE`).
    - **Branch Control Flushing**: Synchronously flushes wrong-path instructions in IF/ID (`FlushD`) and ID/EX (`FlushE`).
 
-3. **Self-Checking SystemVerilog Verification Suite**:
-   - Automated testbench with colored pass/fail reporting, instruction retirement tracer, cycle counter, and CPI calculation.
-   - Formal **SystemVerilog Assertions (SVA)** validating register invariants, stall interlocks, and flush timing.
+3. **Self-Checking Verilog Verification Suite**:
+   - Automated testbench with pass/fail reporting, instruction retirement tracer, cycle counter, and CPI calculation.
+   - Runtime protocol checker ([`rv32i_checks.v`](tb/assertions/rv32i_checks.v)) validating stall interlocks and branch flush timing every clock cycle.
 
 4. **FPGA Board Deployment (Xilinx Spartan-6)**:
-   - Configurable clock divider (10 MHz system clock).
+   - Configurable clock divider (`10 MHz` core clock from `50 MHz` oscillator, `1 kHz` display refresh).
    - 2-Stage button debouncers with 20ms glitch filtering.
    - 4-Digit multiplexed 7-segment hex display controller for live PC and register inspection.
    - 8 Diagnostic LEDs for pipeline status (RegWrite, Stall, Flush, Boot, Heartbeat).
@@ -221,10 +221,11 @@ make sim
 ================================================================================
 Test Suite           | Status   | Passed | Failed | Cycles  | CPI    | Time (s)
 --------------------------------------------------------------------------------
-basic_tests.hex      | PASSED   | 13     | 0      | 121     | 8.64   | 0.04
-hazard_tests.hex     | PASSED   | 8      | 0      | 121     | 13.44  | 0.03
-branch_tests.hex     | PASSED   | 8      | 0      | 121     | 8.64   | 0.03
-fibonacci.hex        | PASSED   | 13     | 0      | 121     | 2.12   | 0.04
+basic_tests.hex      | PASSED   | 13     | 0      | 18      | 1.20   | 0.03
+hazard_tests.hex     | PASSED   | 8      | 0      | 18      | 1.38   | 0.03
+branch_tests.hex     | PASSED   | 8      | 0      | 33      | 1.32   | 0.03
+fibonacci.hex        | PASSED   | 13     | 0      | 116     | 1.14   | 0.04
+cpi_benchmark.hex    | PASSED   | 8      | 0      | 60      | 1.18   | 0.03
 ================================================================================
 >>> OVERALL RESULT: 100% OF TESTS PASSED! PROCESSOR HARDWARE VERIFIED! <<<
 ```
@@ -295,7 +296,7 @@ make synth
 ### Make Targets
 ```bash
 make all      # Assemble test codes, simulate, and synthesize core
-make sim      # Run automated SystemVerilog test suite
+make sim      # Run automated Verilog-2001 test suite
 make synth    # Synthesize RV32I core with Yosys
 make fpga     # Synthesize Spartan-6 top module
 make waves    # Open GTKWave waveform viewer

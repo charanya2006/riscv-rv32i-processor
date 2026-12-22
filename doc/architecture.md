@@ -261,7 +261,8 @@ The unit continuously samples the pipeline registers and enforces data and contr
 
 ### Spartan-6 FPGA Board Implementation
 - **Target Device**: Xilinx Spartan-6 XC6SLX9 / XC6SLX16
-- **Internal Core Clock**: 10 MHz (divided from 50 MHz/100 MHz board oscillator)
+- **Configured Core Clock**: 10 MHz (divided from 50 MHz board oscillator in `rtl/fpga/spartan6_top.sv`; no Spartan-6 place-and-route Fmax run was executed in this environment)
+- **Measured Throughput**: **1.18 CPI** on mixed 51-instruction RV32I workload (`cpi_benchmark.hex` in Icarus Verilog simulation)
 - **Peripherals Integrated**:
   - 2-Stage button debouncers with 20ms glitch filtering
   - 4-Digit time-multiplexed 7-segment hex display

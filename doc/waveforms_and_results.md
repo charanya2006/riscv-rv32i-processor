@@ -143,12 +143,13 @@ WB STAGE:         |            |            |             |              |      
 
 ### Summary Across All Directed & Benchmark Suites
 
-| Test Suite | File | Instructions Retired | Cycles Elapsed | Stalls Injected | Flushes Executed | Measured CPI | Verification Status |
-|---|---|---|---|---|---|---|---|
-| **ALU & Immediate** | `basic_tests.hex` | 14 | 121 | 0 | 1 | 8.64* | **100% PASSED (13/13)** |
-| **RAW & Load-Use**  | `hazard_tests.hex`| 9  | 121 | 2 | 1 | 13.44* | **100% PASSED (8/8)** |
-| **Control Hazards** | `branch_tests.hex`| 14 | 121 | 0 | 6 | 8.64* | **100% PASSED (8/8)** |
-| **Fibonacci Loop**  | `fibonacci.hex`   | 57 | 121 | 0 | 14 | **2.12** | **100% PASSED (13/13)** |
+| Test Suite | File | Tests Checked | Cycles Elapsed | Measured CPI | Verification Status |
+|---|---|---|---|---|---|
+| **ALU & Immediate** | `basic_tests.hex` | 13 | 18 | 1.20 | **100% PASSED (13/13)** |
+| **RAW & Load-Use**  | `hazard_tests.hex`| 8  | 18 | 1.38 | **100% PASSED (8/8)** |
+| **Control Hazards** | `branch_tests.hex`| 8  | 33 | 1.32 | **100% PASSED (8/8)** |
+| **Fibonacci Loop**  | `fibonacci.hex`   | 13 | 116 | 1.14 | **100% PASSED (13/13)** |
+| **Mixed Workload**  | `cpi_benchmark.hex` | 8 | 60 | **1.18** | **100% PASSED (8/8)** |
 
 *\*Note: Directed micro-tests enter an infinite self-loop (`beq x0, x0, end`) at the end of execution while the testbench runs for 120 cycles to confirm steady-state behavior.*
 

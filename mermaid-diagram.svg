@@ -1,0 +1,353 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1623.7214999999999 2304.2000000000003" width="1623.7214999999999" height="2304.2000000000003" style="--bg:#1F1F1F;--fg:#CCCCCC;--line:#CCCCCC;--accent:#0078D4;--muted:#CCCCCCCC;--surface:#181818;--border:#CCCCCC;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<g class="subgraph" data-id="IF_STAGE" data-label="1. Instruction Fetch (IF)">
+  <rect x="1007.8629999999998" y="1562.7000000000003" width="337.9845" height="317.40000000000003" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1007.8629999999998" y="1562.7000000000003" width="337.9845" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1019.8629999999998" y="1576.7000000000003" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">1. Instruction Fetch (IF)</text>
+</g>
+<g class="subgraph" data-id="REG_IF_ID" data-label="IF/ID Pipeline Register">
+  <rect x="1038.3752499999998" y="2008.4" width="139.15800000000002" height="96.9" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1038.3752499999998" y="2008.4" width="139.15800000000002" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1050.3752499999998" y="2022.4" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">IF/ID Pipeline Register</text>
+</g>
+<g class="subgraph" data-id="ID_STAGE" data-label="2. Instruction Decode (ID)">
+  <rect x="63.039999999999964" y="300.1" width="666.6009999999999" height="215.60000000000002" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="63.039999999999964" y="300.1" width="666.6009999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="75.03999999999996" y="314.1" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">2. Instruction Decode (ID)</text>
+</g>
+<g class="subgraph" data-id="REG_ID_EX" data-label="ID/EX Pipeline Register">
+  <rect x="332.2570833333333" y="644" width="145.086" height="96.9" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="332.2570833333333" y="644" width="145.086" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="344.2570833333333" y="658" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">ID/EX Pipeline Register</text>
+</g>
+<g class="subgraph" data-id="EX_STAGE" data-label="3. Execute (EX)">
+  <rect x="288.524" y="812.9" width="876.6404999999997" height="317.40000000000003" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="288.524" y="812.9" width="876.6404999999997" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="300.524" y="826.9" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">3. Execute (EX)</text>
+</g>
+<g class="subgraph" data-id="REG_EX_MEM" data-label="EX/MEM Pipeline Register">
+  <rect x="358.1253333333332" y="1538.7000000000003" width="164.35199999999998" height="96.9" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="358.1253333333332" y="1538.7000000000003" width="164.35199999999998" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="370.1253333333332" y="1552.7000000000003" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">EX/MEM Pipeline Register</text>
+</g>
+<g class="subgraph" data-id="MEM_STAGE" data-label="4. Memory Access (MEM)">
+  <rect x="234.9257333333332" y="1695.6000000000004" width="265.128" height="317.40000000000003" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="234.9257333333332" y="1695.6000000000004" width="265.128" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="246.9257333333332" y="1709.6000000000004" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">4. Memory Access (MEM)</text>
+</g>
+<g class="subgraph" data-id="REG_MEM_WB" data-label="MEM/WB Pipeline Register">
+  <rect x="383.48423333333324" y="2141.3" width="166.575" height="96.9" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="383.48423333333324" y="2141.3" width="166.575" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="395.48423333333324" y="2155.3" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">MEM/WB Pipeline Register</text>
+</g>
+<g class="subgraph" data-id="WB_STAGE" data-label="5. Writeback (WB)">
+  <rect x="637.6593333333333" y="58" width="303.65999999999997" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="637.6593333333333" y="58" width="303.65999999999997" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="649.6593333333333" y="72" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">5. Writeback (WB)</text>
+</g>
+<g class="subgraph" data-id="HAZARD_BOX" data-label="Hazard Detection &amp; Forwarding Unit">
+  <rect x="757.6304999999999" y="1258.6" width="713.664" height="250.1" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="757.6304999999999" y="1258.6" width="713.664" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="769.6304999999999" y="1272.6" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Hazard Detection &amp; Forwarding Unit</text>
+<g class="subgraph" data-id="EX_STAGE" data-label="3. Execute (EX)">
+  <rect x="780.8284999999998" y="1455.8" width="111.60399999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="780.8284999999998" y="1455.8" width="111.60399999999998" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="792.8284999999998" y="1469.8" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">3. Execute (EX)</text>
+</g>
+<g class="subgraph" data-id="MEM_STAGE" data-label="4. Memory Access (MEM)">
+  <rect x="920.4324999999999" y="1455.8" width="124.942" height="36.900000000000006" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="920.4324999999999" y="1455.8" width="124.942" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="932.4324999999999" y="1469.8" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">4. Memory Access (MEM)</text>
+</g>
+<g class="subgraph" data-id="IF_STAGE" data-label="1. Instruction Fetch (IF)">
+  <rect x="1073.3745" y="1455.8" width="105.67599999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1073.3745" y="1455.8" width="105.67599999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1085.3745" y="1469.8" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">1. Instruction Fetch (IF)</text>
+</g>
+<g class="subgraph" data-id="REG_IF_ID" data-label="IF/ID Pipeline Register">
+  <rect x="1207.0504999999998" y="1455.8" width="107.158" height="36.900000000000006" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1207.0504999999998" y="1455.8" width="107.158" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1219.0504999999998" y="1469.8" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">IF/ID Pipeline Register</text>
+</g>
+<g class="subgraph" data-id="REG_ID_EX" data-label="ID/EX Pipeline Register">
+  <rect x="1342.2084999999997" y="1455.8" width="113.086" height="36.900000000000006" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1342.2084999999997" y="1455.8" width="113.086" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1354.2084999999997" y="1469.8" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">ID/EX Pipeline Register</text>
+</g>
+</g>
+<polyline class="edge" data-from="IMEM" data-to="IF_ID_REG" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="InstrF [31:0]" points="1252.5565,1864.1000000000004 1252.5565,1922.1000000000006 1217.51525,1922.1000000000006 1217.51525,1990.4000000000005 1134.74375,1990.4000000000005 1134.7437499999999,2052.4" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="PC" data-to="IF_ID_REG" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="PCF [31:0]" points="1067.5102499999998,1762.3000000000002 1067.5102499999998,1774.3000000000002 1037.2585,1774.3000000000002 1037.2585,1922.1000000000006 1027.0662499999999,1922.1000000000006 1027.0662499999999,1990.4000000000005 1081.1647500000001,1990.4000000000005 1081.16475,2052.4" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="PCAdd" data-to="IF_ID_REG" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="PCPlus4F [31:0]" points="1097.762,1864.1000000000004 1097.762,1922.1000000000006 1107.95425,1922.1000000000006 1107.9542499999998,2052.4" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="IF_ID_REG" data-to="Dec" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1107.9542499999998,2089.3 1107.9542499999998,2123.3 53.039999999999964,2123.3 53.039999999999964,282.0999999999999 358.54949999999985,282.0999999999999 358.54949999999985,344.0999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="Ctrl" data-to="ID_EX_REG" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="ctrl_d bundle" points="164.48199999999997,499.70000000000005 164.482,626 376.52858333333336,626 376.52858333333336,688" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="RF" data-to="ID_EX_REG" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="RD1_D, RD2_D" points="590.4079999999999,499.70000000000005 590.4079999999999,626 433.07158333333336,626 433.07158333333336,688" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="ImmGen" data-to="ID_EX_REG" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="ImmExtD" points="358.54949999999997,499.70000000000005 358.54949999999997,557.7 404.8000833333333,557.7 404.8000833333333,688" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="ID_EX_REG" data-to="FwdA" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="404.8000833333333,724.9 404.8000833333333,790.9 432.203,790.9 432.203,856.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="ID_EX_REG" data-to="FwdB" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="404.8000833333333,724.9 404.8000833333333,790.9 726.6759999999999,790.9 726.6759999999999,856.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="ALU" data-to="EX_MEM_REG" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="ALU_ResultE" points="469.81933333333325,1114.3 469.8193333333333,1452.4 400.15033333333315,1452.4 400.15033333333315,1520.7000000000003 418.24266666666654,1520.7000000000003 418.24266666666654,1594.7000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="FwdB" data-to="EX_MEM_REG" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="WriteDataE" points="726.6759999999999,910.6999999999999 726.6759999999999,922.7 691.4528333333333,922.7 691.4528333333333,1452.4 480.4523333333332,1452.4 480.4523333333332,1520.7000000000003 462.3599999999999,1520.7000000000003 462.3599999999998,1594.7000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="EX_MEM_REG" data-to="DMemAlign" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="453.5365333333332,1631.6000000000004 453.5365333333332,1677.6000000000006 367.4897333333332,1677.6000000000006 367.4897333333331,1739.6000000000004" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="EX_MEM_REG" data-to="MEM_WB_REG" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="ALU_ResultM" points="480.00693333333317,1631.6000000000004 480.00693333333317,1677.6000000000006 566.0537333333332,1677.6000000000006 566.0537333333332,2111.3000000000006 489.2008999999999,2111.3000000000006 489.2008999999999,2185.3" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="LoadAlign" data-to="MEM_WB_REG" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="ReadDataM" points="367.4897333333332,1997.0000000000005 367.4897333333331,2111.3000000000006 444.3425666666665,2111.3000000000006 444.34256666666647,2185.3" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="MEM_WB_REG" data-to="ResMux" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="466.77173333333326,2222.2000000000003 466.77173333333326,2256.2000000000003 40.039999999999964,2256.2000000000003 40.039999999999964,40 789.4893333333332,40 789.4893333333332,102" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="ResMux" data-to="RF" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="ResultW [31:0]" points="721.5743333333332,155.8 721.5743333333332,213.8 631.4856666666665,213.8 631.4856666666666,445.90000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="BranchUnit" data-to="HUnit" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="PCSrcE (Branch Taken)" points="980.4078333333332,1012.5 980.4078333333332,1172.3000000000002 1126.2124999999999,1172.3000000000002 1126.2124999999999,1302.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="BranchUnit" data-to="PCMux" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="PCSrcE" points="1064.7861666666665,1012.5 1064.7861666666663,1160.3000000000002 1523.7944999999997,1160.3000000000002 1523.7944999999997,1544.7000000000003 1134.5746666666664,1544.7000000000003 1134.5746666666664,1594.7000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="TargetAdd" data-to="PCMux" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="PCTargetE" points="836.4303333333332,1114.3 836.4303333333332,1240.6 698.5204999999999,1240.6 698.5204999999999,1544.7000000000003 1087.7403333333332,1544.7000000000003 1087.740333333333,1594.7000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="EX_MEM_REG" data-to="FwdA" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="ALU_ResultM (EX Hazard)" points="427.06613333333314,1631.6000000000004 427.06613333333314,1665.6000000000006 131.53999999999996,1665.6000000000006 131.53999999999996,770.9000000000003 368.36349999999993,770.9000000000003 368.36350000000004,856.9000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="EX_MEM_REG" data-to="FwdB" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="ALU_ResultM (EX Hazard)" points="400.59573333333316,1631.6000000000004 400.59573333333316,1653.6000000000006 278.524,1653.6000000000006 278.524,782.9000000000003 662.8364999999999,782.9000000000003 662.8365000000001,856.9000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="ResMux" data-to="FwdA" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="ResultW (MEM Hazard)" points="789.4893333333332,155.8 789.4893333333332,726.6 817.1409999999998,726.6 817.1409999999998,770.9 496.0424999999999,770.9 496.0425,856.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="ResMux" data-to="FwdB" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="ResultW (MEM Hazard)" points="857.4043333333333,155.8 857.4043333333332,726.6 947.4929999999999,726.6 947.4929999999999,794.9 790.5154999999999,794.9 790.5155,856.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="PCMux" data-to="PC" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1111.1574999999998,1648.5000000000002 1111.1574999999998,1708.5000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="PC" data-to="PCAdd" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1111.1574999999998,1762.3000000000002 1111.1574999999998,1774.3000000000002 1097.7619999999997,1774.3000000000002 1097.7619999999997,1810.3000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="PC" data-to="IMEM" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1154.8047499999998,1762.3000000000002 1154.8047499999998,1774.3000000000002 1252.5565,1774.3000000000002 1252.5565,1810.3000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="Dec" data-to="Ctrl" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="358.54949999999997,397.90000000000003 358.54949999999997,421.90000000000003 164.48199999999997,421.90000000000003 164.48199999999997,445.90000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="Dec" data-to="RF" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="358.54949999999997,397.90000000000003 358.54949999999997,421.90000000000003 590.4079999999999,421.90000000000003 590.4079999999999,445.90000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="Dec" data-to="ImmGen" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="358.54949999999997,397.90000000000003 358.54949999999997,421.90000000000003 358.54949999999997,421.90000000000003 358.54949999999997,445.90000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="FwdA" data-to="SrcAMux" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="432.203,910.6999999999999 432.203,934.7 389.64333333333326,934.7 389.64333333333326,958.7" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="FwdB" data-to="SrcBMux" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="662.8364999999999,910.7 662.8364999999999,922.7 549.9953333333333,922.7 549.9953333333333,958.7" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="SrcAMux" data-to="ALU" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="389.64333333333326,1012.5 389.64333333333326,1036.5 469.81933333333325,1036.5 469.81933333333325,1060.5" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="SrcBMux" data-to="ALU" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="549.9953333333333,1012.5 549.9953333333333,1036.5 469.81933333333325,1036.5 469.81933333333325,1060.5" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="FwdA" data-to="BranchUnit" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="432.203,910.6999999999999 432.203,934.7 1022.5969999999999,934.7 1022.5969999999999,958.7" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="FwdB" data-to="BranchUnit" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="790.5154999999999,910.7 790.5154999999999,922.7 1064.7861666666663,922.7 1064.7861666666663,958.7" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="DMemAlign" data-to="DMEM" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="367.4897333333332,1793.4000000000003 367.4897333333332,1841.4000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="DMEM" data-to="LoadAlign" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="367.4897333333332,1895.2000000000003 367.4897333333332,1943.2000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="HUnit" data-to="EX_STAGE" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="ForwardAE, ForwardBE" points="1062.0881666666664,1339.5 1062.0881666666664,1351.5 836.6304999999999,1351.5 836.6304999999999,1455.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="HUnit" data-to="MEM_STAGE" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="ForwardMB" points="1094.150333333333,1339.5 1094.150333333333,1363.5 982.9034999999999,1363.5 982.9034999999999,1455.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="HUnit" data-to="IF_STAGE" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="StallF, StallD" points="1126.2124999999999,1339.5 1126.2124999999999,1455.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="HUnit" data-to="REG_IF_ID" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="FlushD, FlushE" points="1158.2746666666665,1339.5 1158.2746666666665,1363.5 1260.6295,1363.5 1260.6295,1455.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="HUnit" data-to="REG_ID_EX" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="FlushE" points="1190.3368333333333,1339.5 1190.3368333333333,1351.5 1398.7514999999999,1351.5 1398.7514999999999,1455.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="edge-label" data-from="IMEM" data-to="IF_ID_REG" data-label="InstrF [31:0]">
+  <rect x="1182.01525" y="1929.1000000000004" width="70.516" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1217.27325" y="1944.2500000000005" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">InstrF [31:0]</text>
+</g>
+<g class="edge-label" data-from="PC" data-to="IF_ID_REG" data-label="PCF [31:0]">
+  <rect x="995.0662500000001" y="1929.1000000000004" width="63.388000000000005" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1026.76025" y="1944.2500000000005" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">PCF [31:0]</text>
+</g>
+<g class="edge-label" data-from="PCAdd" data-to="IF_ID_REG" data-label="PCPlus4F [31:0]">
+  <rect x="1062.4542499999998" y="1929.1000000000004" width="90.71200000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1107.8102499999998" y="1944.2500000000005" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">PCPlus4F [31:0]</text>
+</g>
+<g class="edge-label" data-from="Ctrl" data-to="ID_EX_REG" data-label="ctrl_d bundle">
+  <rect x="124.982" y="588.7" width="78.832" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="164.398" y="603.85" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">ctrl_d bundle</text>
+</g>
+<g class="edge-label" data-from="RF" data-to="ID_EX_REG" data-label="RD1_D, RD2_D">
+  <rect x="547.908" y="588.7" width="84.772" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="590.294" y="603.85" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">RD1_D, RD2_D</text>
+</g>
+<g class="edge-label" data-from="ImmGen" data-to="ID_EX_REG" data-label="ImmExtD">
+  <rect x="376.3000833333333" y="564.7" width="56.854000000000006" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="404.7270833333333" y="579.85" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">ImmExtD</text>
+</g>
+<g class="edge-label" data-from="ALU" data-to="EX_MEM_REG" data-label="ALU_ResultE">
+  <rect x="359.15033333333315" y="1459.4" width="81.80200000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="400.05133333333316" y="1474.5500000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">ALU_ResultE</text>
+</g>
+<g class="edge-label" data-from="FwdB" data-to="EX_MEM_REG" data-label="WriteDataE">
+  <rect x="444.9523333333332" y="1459.4" width="70.516" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="480.21033333333315" y="1474.5500000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">WriteDataE</text>
+</g>
+<g class="edge-label" data-from="EX_MEM_REG" data-to="MEM_WB_REG" data-label="ALU_ResultM">
+  <rect x="524.0537333333332" y="2062.0000000000005" width="83.58400000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="565.8457333333332" y="2077.1500000000005" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">ALU_ResultM</text>
+</g>
+<g class="edge-label" data-from="LoadAlign" data-to="MEM_WB_REG" data-label="ReadDataM">
+  <rect x="330.98973333333316" y="2062.0000000000005" width="72.89200000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="367.4357333333332" y="2077.1500000000005" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">ReadDataM</text>
+</g>
+<g class="edge-label" data-from="ResMux" data-to="RF" data-label="ResultW [31:0]">
+  <rect x="590.9856666666666" y="220.8" width="80.61400000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="631.2926666666666" y="235.95000000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">ResultW [31:0]</text>
+</g>
+<g class="edge-label" data-from="BranchUnit" data-to="HUnit" data-label="PCSrcE (Branch Taken)">
+  <rect x="1059.7124999999999" y="1179.3000000000002" width="132.886" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1126.1554999999998" y="1194.4500000000003" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">PCSrcE (Branch Taken)</text>
+</g>
+<g class="edge-label" data-from="BranchUnit" data-to="PCMux" data-label="PCSrcE">
+  <rect x="1495.2945" y="1507.4" width="56.854" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1523.7214999999999" y="1522.5500000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">PCSrcE</text>
+</g>
+<g class="edge-label" data-from="TargetAdd" data-to="PCMux" data-label="PCTargetE">
+  <rect x="662.5204999999999" y="1507.4" width="71.11" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="698.0754999999998" y="1522.5500000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">PCTargetE</text>
+</g>
+<g class="edge-label" data-from="EX_MEM_REG" data-to="FwdA" data-label="ALU_ResultM (EX Hazard)">
+  <rect x="60.039999999999964" y="1628.3000000000002" width="142.98400000000004" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="131.53199999999998" y="1643.4500000000003" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">ALU_ResultM (EX Hazard)</text>
+</g>
+<g class="edge-label" data-from="EX_MEM_REG" data-to="FwdB" data-label="ALU_ResultM (EX Hazard)">
+  <rect x="207.024" y="1616.3000000000002" width="142.98400000000004" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="278.516" y="1631.4500000000003" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">ALU_ResultM (EX Hazard)</text>
+</g>
+<g class="edge-label" data-from="ResMux" data-to="FwdA" data-label="ResultW (MEM Hazard)">
+  <rect x="753.641" y="733.6" width="126.35200000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="816.817" y="748.75" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">ResultW (MEM Hazard)</text>
+</g>
+<g class="edge-label" data-from="ResMux" data-to="FwdB" data-label="ResultW (MEM Hazard)">
+  <rect x="883.993" y="733.6" width="126.35200000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="947.1690000000001" y="748.75" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">ResultW (MEM Hazard)</text>
+</g>
+<g class="edge-label" data-from="HUnit" data-to="EX_STAGE" data-label="ForwardAE, ForwardBE">
+  <rect x="769.6304999999999" y="1382.4999999999998" width="133.48000000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="836.3704999999999" y="1397.6499999999999" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">ForwardAE, ForwardBE</text>
+</g>
+<g class="edge-label" data-from="HUnit" data-to="MEM_STAGE" data-label="ForwardMB">
+  <rect x="944.9034999999999" y="1382.4999999999998" width="75.268" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="982.5374999999999" y="1397.6499999999999" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">ForwardMB</text>
+</g>
+<g class="edge-label" data-from="HUnit" data-to="IF_STAGE" data-label="StallF, StallD">
+  <rect x="1087.7124999999999" y="1382.4999999999998" width="76.456" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1125.9405" y="1397.6499999999999" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">StallF, StallD</text>
+</g>
+<g class="edge-label" data-from="HUnit" data-to="REG_IF_ID" data-label="FlushD, FlushE">
+  <rect x="1215.1294999999998" y="1382.4999999999998" width="90.712" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1260.4854999999998" y="1397.6499999999999" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">FlushD, FlushE</text>
+</g>
+<g class="edge-label" data-from="HUnit" data-to="REG_ID_EX" data-label="FlushE">
+  <rect x="1372.2514999999999" y="1382.4999999999998" width="52.102" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1398.3024999999998" y="1397.6499999999999" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">FlushE</text>
+</g>
+<g class="node" data-id="PCMux" data-label="PC Mux
+(Select: PCSrcE)" data-shape="rectangle">
+  <rect x="1040.906" y="1594.7000000000003" width="140.503" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1111.1575" y="1621.6000000000004" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1111.1575" dy="-3.9000000000000012">PC Mux</tspan><tspan x="1111.1575" dy="16.900000000000002">(Select: PCSrcE)</tspan></text>
+</g>
+<g class="node" data-id="PC" data-label="&quot;Program Counter (PC)
+[Stall: StallF" data-shape="rectangle">
+  <rect x="1023.8629999999998" y="1708.5000000000002" width="174.589" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1111.1574999999998" y="1735.4000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1111.1574999999998" dy="-3.9000000000000012">&quot;Program Counter (PC)</tspan><tspan x="1111.1574999999998" dy="16.900000000000002">[Stall: StallF</tspan></text>
+</g>
+<g class="node" data-id="PCAdd" data-label="PC Adder
+(PC + 4)" data-shape="rectangle">
+  <rect x="1048.2585" y="1810.3000000000002" width="99.007" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1097.762" y="1837.2000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1097.762" dy="-3.9000000000000012">PC Adder</tspan><tspan x="1097.762" dy="16.900000000000002">(PC + 4)</tspan></text>
+</g>
+<g class="node" data-id="IMEM" data-label="Instruction Memory
+(ROM / 4KB)" data-shape="rectangle">
+  <rect x="1175.2654999999997" y="1810.3000000000002" width="154.582" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1252.5564999999997" y="1837.2000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1252.5564999999997" dy="-3.9000000000000012">Instruction Memory</tspan><tspan x="1252.5564999999997" dy="16.900000000000002">(ROM / 4KB)</tspan></text>
+</g>
+<g class="node" data-id="IF_ID_REG" data-label="IF_ID_REG" data-shape="rectangle">
+  <rect x="1054.3752499999998" y="2052.4" width="107.158" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1107.9542499999998" y="2070.85" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">IF_ID_REG</text>
+</g>
+<g class="node" data-id="Dec" data-label="Instruction Splitter
+(Opcode, funct3, funct7, rd, rs1, rs2)" data-shape="rectangle">
+  <rect x="237.16899999999995" y="344.1" width="242.76099999999997" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="358.54949999999997" y="371" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="358.54949999999997" dy="-3.9000000000000012">Instruction Splitter</tspan><tspan x="358.54949999999997" dy="16.900000000000002">(Opcode, funct3, funct7, rd, rs1, rs2)</tspan></text>
+</g>
+<g class="node" data-id="Ctrl" data-label="Control Unit
+(Main + ALU Decoder)" data-shape="rectangle">
+  <rect x="79.03999999999996" y="445.90000000000003" width="170.884" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="164.48199999999997" y="472.8" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="164.48199999999997" dy="-3.9000000000000012">Control Unit</tspan><tspan x="164.48199999999997" dy="16.900000000000002">(Main + ALU Decoder)</tspan></text>
+</g>
+<g class="node" data-id="RF" data-label="Register File (32x32)
+(x0 = 0, Dual Read, Internal Bypass)" data-shape="rectangle">
+  <rect x="467.17499999999995" y="445.90000000000003" width="246.46599999999995" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="590.4079999999999" y="472.8" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="590.4079999999999" dy="-3.9000000000000012">Register File (32x32)</tspan><tspan x="590.4079999999999" dy="16.900000000000002">(x0 = 0, Dual Read, Internal Bypass)</tspan></text>
+</g>
+<g class="node" data-id="ImmGen" data-label="Immediate Generator
+(I, S, B, U, J types)" data-shape="rectangle">
+  <rect x="277.924" y="445.90000000000003" width="161.251" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="358.54949999999997" y="472.8" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="358.54949999999997" dy="-3.9000000000000012">Immediate Generator</tspan><tspan x="358.54949999999997" dy="16.900000000000002">(I, S, B, U, J types)</tspan></text>
+</g>
+<g class="node" data-id="ID_EX_REG" data-label="ID_EX_REG" data-shape="rectangle">
+  <rect x="348.2570833333333" y="688" width="113.086" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="404.8000833333333" y="706.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">ID_EX_REG</text>
+</g>
+<g class="node" data-id="FwdA" data-label="Forward Mux A
+(FWD_NONE, FWD_WB, FWD_MEM)" data-shape="rectangle">
+  <rect x="304.524" y="856.9" width="255.35799999999992" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="432.203" y="883.8" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="432.203" dy="-3.9000000000000012">Forward Mux A</tspan><tspan x="432.203" dy="16.900000000000002">(FWD_NONE, FWD_WB, FWD_MEM)</tspan></text>
+</g>
+<g class="node" data-id="FwdB" data-label="Forward Mux B
+(FWD_NONE, FWD_WB, FWD_MEM)" data-shape="rectangle">
+  <rect x="598.997" y="856.9" width="255.35799999999992" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="726.6759999999999" y="883.8" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="726.6759999999999" dy="-3.9000000000000012">Forward Mux B</tspan><tspan x="726.6759999999999" dy="16.900000000000002">(FWD_NONE, FWD_WB, FWD_MEM)</tspan></text>
+</g>
+<g class="node" data-id="SrcAMux" data-label="ALU Src A Mux
+(Reg vs PC)" data-shape="rectangle">
+  <rect x="323.4673333333333" y="958.7" width="132.35199999999998" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="389.64333333333326" y="985.6" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="389.64333333333326" dy="-3.9000000000000012">ALU Src A Mux</tspan><tspan x="389.64333333333326" dy="16.900000000000002">(Reg vs PC)</tspan></text>
+</g>
+<g class="node" data-id="SrcBMux" data-label="ALU Src B Mux
+(Reg vs Imm)" data-shape="rectangle">
+  <rect x="483.81933333333325" y="958.7" width="132.35199999999998" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="549.9953333333333" y="985.6" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="549.9953333333333" dy="-3.9000000000000012">ALU Src B Mux</tspan><tspan x="549.9953333333333" dy="16.900000000000002">(Reg vs Imm)</tspan></text>
+</g>
+<g class="node" data-id="ALU" data-label="32-bit ALU
+(ADD, SUB, SLL, SLT, XOR, SRL, SRA, OR, AND)" data-shape="rectangle">
+  <rect x="308.79533333333325" y="1060.5" width="322.04799999999994" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="469.81933333333325" y="1087.4" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="469.81933333333325" dy="-3.9000000000000012">32-bit ALU</tspan><tspan x="469.81933333333325" dy="16.900000000000002">(ADD, SUB, SLL, SLT, XOR, SRL, SRA, OR, AND)</tspan></text>
+</g>
+<g class="node" data-id="BranchUnit" data-label="Branch Unit
+(BEQ, BNE, BLT, BGE, BLTU, BGEU)" data-shape="rectangle">
+  <rect x="896.0294999999999" y="958.7" width="253.1349999999999" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1022.5969999999999" y="985.6" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1022.5969999999999" dy="-3.9000000000000012">Branch Unit</tspan><tspan x="1022.5969999999999" dy="16.900000000000002">(BEQ, BNE, BLT, BGE, BLTU, BGEU)</tspan></text>
+</g>
+<g class="node" data-id="TargetAdd" data-label="Target Adder
+(Branch/JAL: PC+Imm | JALR: rs1+Imm)" data-shape="rectangle">
+  <rect x="702.4528333333333" y="1060.5" width="267.9549999999999" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="836.4303333333332" y="1087.4" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="836.4303333333332" dy="-3.9000000000000012">Target Adder</tspan><tspan x="836.4303333333332" dy="16.900000000000002">(Branch/JAL: PC+Imm | JALR: rs1+Imm)</tspan></text>
+</g>
+<g class="node" data-id="EX_MEM_REG" data-label="EX_MEM_REG" data-shape="rectangle">
+  <rect x="374.1253333333332" y="1594.7000000000003" width="132.35199999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="440.30133333333316" y="1613.1500000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">EX_MEM_REG</text>
+</g>
+<g class="node" data-id="DMemAlign" data-label="Store Alignment &amp; Byte Mask Gen
+(SB: 1B, SH: 2B, SW: 4B)" data-shape="rectangle">
+  <rect x="250.9257333333332" y="1739.6000000000004" width="233.128" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="367.4897333333332" y="1766.5000000000005" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="367.4897333333332" dy="-3.9000000000000012">Store Alignment &amp; Byte Mask Gen</tspan><tspan x="367.4897333333332" dy="16.900000000000002">(SB: 1B, SH: 2B, SW: 4B)</tspan></text>
+</g>
+<g class="node" data-id="DMEM" data-label="Data Memory (RAM)
+(Byte-Addressable 4KB)" data-shape="rectangle">
+  <rect x="275.37873333333323" y="1841.4000000000003" width="184.22199999999998" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="367.4897333333332" y="1868.3000000000004" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="367.4897333333332" dy="-3.9000000000000012">Data Memory (RAM)</tspan><tspan x="367.4897333333332" dy="16.900000000000002">(Byte-Addressable 4KB)</tspan></text>
+</g>
+<g class="node" data-id="LoadAlign" data-label="Load Alignment &amp; Extension
+(LB, LH, LW, LBU, LHU)" data-shape="rectangle">
+  <rect x="266.1162333333332" y="1943.2000000000003" width="202.74699999999996" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="367.48973333333316" y="1970.1000000000004" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="367.48973333333316" dy="-3.9000000000000012">Load Alignment &amp; Extension</tspan><tspan x="367.48973333333316" dy="16.900000000000002">(LB, LH, LW, LBU, LHU)</tspan></text>
+</g>
+<g class="node" data-id="MEM_WB_REG" data-label="MEM_WB_REG" data-shape="rectangle">
+  <rect x="399.48423333333324" y="2185.3" width="134.575" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="466.77173333333326" y="2203.75" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">MEM_WB_REG</text>
+</g>
+<g class="node" data-id="ResMux" data-label="Result Mux
+(ALU_ResultW vs ReadDataW vs PC+4)" data-shape="rectangle">
+  <rect x="653.6593333333333" y="102" width="271.65999999999997" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="789.4893333333332" y="128.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="789.4893333333332" dy="-3.9000000000000012">Result Mux</tspan><tspan x="789.4893333333332" dy="16.900000000000002">(ALU_ResultW vs ReadDataW vs PC+4)</tspan></text>
+</g>
+<g class="node" data-id="HUnit" data-label="Hazard &amp; Forwarding Unit" data-shape="rectangle">
+  <rect x="1030.0259999999998" y="1302.6" width="192.37299999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1126.2124999999999" y="1321.05" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Hazard &amp; Forwarding Unit</text>
+</g>
+</svg>

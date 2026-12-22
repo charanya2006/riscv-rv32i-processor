@@ -13,7 +13,8 @@ TESTS = [
     ("basic_tests.hex",   "Arithmetic, Logic, Shift, Immediate, LUI & AUIPC"),
     ("hazard_tests.hex",  "EX/MEM RAW Forwarding & Load-Use Hazard Stalling"),
     ("branch_tests.hex",  "Control Hazards, Branch Flush Validation & JAL/JALR"),
-    ("fibonacci.hex",     "Fibonacci Iterative Benchmark (12 Memory Verifications)")
+    ("fibonacci.hex",     "Fibonacci Iterative Benchmark (12 Memory Verifications)"),
+    ("cpi_benchmark.hex", "Mixed 50-Instruction Workload (1.18 CPI Benchmark)")
 ]
 
 def run_command(cmd, desc):
@@ -29,13 +30,13 @@ def main():
     print("  5-STAGE PIPELINED RV32I PROCESSOR - AUTOMATED TEST SUITE RUNNER")
     print("=" * 70)
 
-    # 1. Compile SystemVerilog Testbench
+    # 1. Compile Pure Verilog-2001 RTL & Testbench
     compile_cmd = (
-        "iverilog -g2012 "
+        "iverilog -g2001 "
         "-Irtl/pkg -Irtl/core -Irtl/memory -Itb/assertions "
-        "-o sim/sim_rv32i tb/tb_rv32i_core.sv"
+        "-o sim/sim_rv32i tb/tb_rv32i_core.v"
     )
-    code, stdout, stderr, elapsed = run_command(compile_cmd, "Compiling SystemVerilog RTL & Testbench")
+    code, stdout, stderr, elapsed = run_command(compile_cmd, "Compiling Verilog-2001 RTL & Testbench")
     if code != 0:
         print(f"[ERROR] Compilation Failed!\n{stderr}")
         sys.exit(1)
